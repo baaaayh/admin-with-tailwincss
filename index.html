@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>AdminLTE 3 | DataTables</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./dist/assets/styles/index.css" />
+    <script
+      src="https://kit.fontawesome.com/8fe013be31.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="wrapper grid grid-cols-1 grid-rows-1 items-start z-1">
+      <div class="nav-container relative h-full col-start-1 row-start-1">
+        <div class="dim"></div>
+        <nav class="side-bar h-full inline-block bg-[#343a40]">
+          <div class="side-bar__wrapper">
+            <h1 class="logo border-b-[1px] border-b-[#4b545c]">
+              <a href="./" class="block px-3 py-2">
+                <img
+                  src="./src/assets/img/AdminLTELogo.png"
+                  alt="AdminLTE logo"
+                  class="inline-block mx-[0.5rem] w-[33px] opacity-70"
+                />
+                <span
+                  class="web-name font-light text-[20px] text-white opacity-70 align-middle"
+                  >AdminLTE 3</span
+                >
+              </a>
+            </h1>
+            <div class="side-bar__nav px-[10px]">
+              <div class="side-bar__user">
+                <div
+                  class="side-bar__card pb-[16px] my-[16px] border-b-[1px] border-b-[#4b545c]"
+                >
+                  <span
+                    class="inline-block w-[30px] ml-[10px] mr-[13px] rounded-[50%] overflow-hidden align-middle"
+                  >
+                    <img src="./src/assets/img/user.jpg" alt="KIM JOO HYUNG" />
+                  </span>
+                  <span
+                    class="user-name inline-block text-[#fff] opacity-70 text-[14px] align-middle"
+                    >KIM JOO HYUNG</span
+                  >
+                </div>
+              </div>
+              <div class="side-bar__search">
+                <div
+                  class="search__input relative rounded-sm border-[1px] border-[#fff]/50 text-[0px]"
+                >
+                  <label
+                    for="searchInput"
+                    class="text-[0px] width-[0px] h-[0px] overflow- opacity-0"
+                    >SEARCH</label
+                  >
+                  <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search"
+                    class="w-[100%] pr-[45px] h-[40px] py-2 px-3 text-[#fff] text-[16px] placeholder:text-[#fff]/30"
+                  />
+                  <button
+                    type="submit"
+                    class="absolute top-[50%] right-[0px] translate-y-[-50%] inline-block text-[0px] p-[12px] cursor-pointer hover:bg-[#fff]/0 hover:bg-[#fff]/10 [transition:background_0.3s_ease] border-l-[1px] border-[#fff]/50"
+                  >
+                    <span
+                      class="inline-block fas fa-fw fa-search text-[16px] text-[#fff]"
+                    ></span>
+                    SEARCH
+                  </button>
+                </div>
+              </div>
+              <div class="side-bar__menu mt-[10px]">
+                <ul class="side-bar__list">
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper depth1-button">
+                      <span class="item__icon fas fa-tachometer-alt"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Dashboard</span>
+                        <span class="fas fa-angle-left item__arrow"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="far fa-circle item__icon"> </span>
+                            <span class="item__text">Dashboard V1</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="far fa-circle item__icon"> </span>
+                            <span class="item__text">Dashboard V2</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="far fa-circle item__icon"> </span>
+                            <span class="item__text">Dashboard V3</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <a href="./" type="button" class="item__wrapper">
+                      <span class="item__icon nav-icon fas fa-th"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Widgets</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li
+                    class="side-bar__category depth1 side-bar__category--current"
+                  >
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-table"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Tables</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Simple Tables</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a
+                            href="./"
+                            type="button"
+                            class="item__wrapper item__wrapper--current"
+                          >
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Data Tables</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">jsGrid</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-copy"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Layout Options</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Top Navigation</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text"
+                              >Top Navigation + Sidebar</span
+                            >
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Boxed</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-chart-pie"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Charts</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">ChartJS</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Flot</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Inline</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-tree"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">UI Elements</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">General</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Icons</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Buttons</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-edit"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Forms</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">General Elements</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Advanced Elements</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Editors</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="side-bar__menu mt-[10px]">
+                <h2 class="text-[#fff]/70 px-3 py-2">EXPAMPLES</h2>
+                <ul class="side-bar__list">
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper depth1-button">
+                      <span class="item__icon fas fa-tachometer-alt"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Calendar</span>
+                      </div>
+                    </button>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <a href="./" type="button" class="item__wrapper">
+                      <span class="item__icon nav-icon fas fa-th"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Gallery</span>
+                      </div>
+                    </a>
+                  </li>
+                  <li
+                    class="side-bar__category side-bar__category--active depth1"
+                  >
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-table"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Kanban Board</span>
+                      </div>
+                    </button>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-copy"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Mailbox</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Inbox</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Compose</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Read</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-chart-pie"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Pages</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Invoce</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Profile</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">E-Commerce</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-tree"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Extras</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text"
+                              >Login &amp; Register V1</span
+                            >
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text"
+                              >Login &amp; Register V2</span
+                            >
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Lockscreen</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="side-bar__category depth1">
+                    <button type="button" class="item__wrapper">
+                      <span class="item__icon fas fa-edit"> </span>
+                      <div class="icon__content relative pl-[30px]">
+                        <span class="item__text">Forms</span>
+                        <span class="item__arrow fas fa-angle-left"></span>
+                      </div>
+                    </button>
+                    <div class="side-bar__depth2">
+                      <ul class="side-bar__list">
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">General Elements</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Advanced Elements</span>
+                          </a>
+                        </li>
+                        <li class="side-bar__item depth2">
+                          <a href="./" type="button" class="item__wrapper">
+                            <span class="item__icon far fa-circle"> </span>
+                            <span class="item__text">Editors</span>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+      <div
+        class="view col-start-1 row-start-1 flex w-full h-full flex-nowrap flex-col"
+      >
+        <header class="header">
+          <div class="header__wrapper">
+            <nav class="header__nav p-2 flex justify-between">
+              <div class="menu">
+                <button type="button" class="nav-button">
+                  <span class="fas fa-bars">SIDE BAR</span>
+                </button>
+                <ul>
+                  <li class="header__nav-item">
+                    <a href="./">Home</a>
+                  </li>
+                  <li class="header__nav-item">
+                    <a href="./">Contact</a>
+                  </li>
+                </ul>
+              </div>
+              <ul>
+                <li class="header__nav-item">
+                  <button type="button">
+                    <span class="fas fa-search">SEARCH</span>
+                  </button>
+                </li>
+                <li class="header__nav-item">
+                  <button type="button">
+                    <span class="far fa-comments">CHAT</span>
+                  </button>
+                </li>
+                <li class="header__nav-item">
+                  <button type="button">
+                    <span class="far fa-bell">ALARM</span>
+                  </button>
+                </li>
+                <li class="header__nav-item">
+                  <button type="button">
+                    <span class="fas fa-expand-arrows-alt">FULL SCREEN</span>
+                  </button>
+                </li>
+                <li class="header__nav-item">
+                  <button type="button">
+                    <span class="fas fa-th-large">GALLERY</span>
+                  </button>
+                </li>
+              </ul>
+            </nav>
+            <div></div>
+          </div>
+        </header>
+        <div class="content flex-1 py-4 bg-[#f4f6f9]">
+          <div class="content__wrapper px-2">
+            <div class="title py-4 flex w-full justify-between">
+              <h3 class="text-[#212529] text-3xl font-medium">DataTables</h3>
+              <nav class="bread-crumbs flex items-center">
+                <ul class="flex justify-betwwen">
+                  <li><a href="./Home" class="home">Home</a></li>
+                  <li>/</li>
+                  <li><a href="./Home">DataTables</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="content-box">
+              <div class="content-box__title">
+                <h4>DataTable with minimal features &amp; hover style</h4>
+              </div>
+              <div class="content-box__body">
+                <div class="table-container">
+                  <table class="table">
+                    <caption class="hidden">
+                      DataTable with minimal features & hover style
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th>Rendering engine</th>
+                        <th>Browser</th>
+                        <th>Platform(s)</th>
+                        <th>Engine version</th>
+                        <th>CSS grade</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 1.0</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.7</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 1.4</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 2.0</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 3.0</td>
+                        <td>Win 2k+ / OSX.2+</td>
+                        <td>1.9</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Camino 1.0</td>
+                        <td>OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Camino 1.5</td>
+                        <td>OSX.3+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Netscape 7.2</td>
+                        <td>Win 95+ / Mac OS 8.6-9.2</td>
+                        <td>1.7</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Netscape Browser 8</td>
+                        <td>Win 98SE+</td>
+                        <td>1.7</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Netscape Navigator 9</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Mozilla 1.0</td>
+                        <td>Win 95+ / OSX.1+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                    </tbody>
+                    <tfoot>
+                      <tr>
+                        <th>Rendering engine</th>
+                        <th>Browser</th>
+                        <th>Platform(s)</th>
+                        <th>Engine version</th>
+                        <th>CSS grade</th>
+                      </tr>
+                    </tfoot>
+                  </table>
+                </div>
+              </div>
+              <div class="content-box__footer">
+                <span>Showing 1 to 10 of 57 entries</span>
+                <div class="pagination">
+                  <ul>
+                    <li><a href="./" class="disabled">Previous</a></li>
+                    <li><a href="./" class="active">1</a></li>
+                    <li><a href="./">2</a></li>
+                    <li><a href="./">3</a></li>
+                    <li><a href="./">4</a></li>
+                    <li><a href="./">5</a></li>
+                    <li><a href="./">Next</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content-box">
+              <div class="content-box__title">
+                <h4>DataTable with minimal features &amp; hover style</h4>
+              </div>
+              <div class="content-box__body">
+                <div class="table-container">
+                  <table class="table type2">
+                    <caption class="hidden">
+                      DataTable with minimal features & hover style
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th>Rendering engine</th>
+                        <th>Browser</th>
+                        <th>Platform(s)</th>
+                        <th>Engine version</th>
+                        <th>CSS grade</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 1.0</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.7</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 1.4</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 2.0</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Firefox 3.0</td>
+                        <td>Win 2k+ / OSX.2+</td>
+                        <td>1.9</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Camino 1.0</td>
+                        <td>OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Camino 1.5</td>
+                        <td>OSX.3+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Netscape 7.2</td>
+                        <td>Win 95+ / Mac OS 8.6-9.2</td>
+                        <td>1.7</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Netscape Browser 8</td>
+                        <td>Win 98SE+</td>
+                        <td>1.7</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Netscape Navigator 9</td>
+                        <td>Win 98+ / OSX.2+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                      <tr>
+                        <td>Gecko</td>
+                        <td>Mozilla 1.0</td>
+                        <td>Win 95+ / OSX.1+</td>
+                        <td>1.8</td>
+                        <td>A</td>
+                      </tr>
+                    </tbody>
+                    <tfoot>
+                      <tr>
+                        <th>Rendering engine</th>
+                        <th>Browser</th>
+                        <th>Platform(s)</th>
+                        <th>Engine version</th>
+                        <th>CSS grade</th>
+                      </tr>
+                    </tfoot>
+                  </table>
+                </div>
+              </div>
+              <div class="content-box__footer">
+                <span>Showing 1 to 10 of 57 entries</span>
+                <div class="pagination">
+                  <ul>
+                    <li><a href="./" class="disabled">Previous</a></li>
+                    <li><a href="./" class="active">1</a></li>
+                    <li><a href="./">2</a></li>
+                    <li><a href="./">3</a></li>
+                    <li><a href="./">4</a></li>
+                    <li><a href="./">5</a></li>
+                    <li><a href="./">Next</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="footer">
+          <div class="footer__wrapper p-4 flex justify-between">
+            <p class="text-[#869099]">
+              <b
+                >Copyright © 2014-2021
+                <span class="text-[#0056b3]">AdminLTE.io</span>.</b
+              >
+              All rights reserved.
+            </p>
+
+            <span class="text-[#869099]"><b>Version</b>3.2.0</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+  <script src="./src/assets/script/index.js"></script>
+</html>

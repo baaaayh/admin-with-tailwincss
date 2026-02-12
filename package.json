@@ -1,0 +1,18 @@
+{
+  "name": "admin-with-tailwindcss",
+  "version": "1.0.0",
+  "description": "- HTML : 시맨틱 마크업 기반으로 화면 구성.\r - Javascript : 프레임워크 사용 없이 JavaScript로 동적 UI와 인터랙션 구현.\r - Tailwind CSS : 유틸리티 조합과 @apply를 병행해 공통 스타일을 구조적으로 관리.\r - NPM : Tailwind CSS를 npm으로 사용해 @apply 등으로 유지보수성 강화.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx @tailwindcss/cli -i ./src/assets/styles/index.css -o ./dist/assets/styles/index.css --watch",
+    "build": "npx @tailwindcss/cli -i ./src/assets/styles/index.css -o ./dist/assets/styles/index.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
